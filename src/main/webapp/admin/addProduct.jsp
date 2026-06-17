@@ -28,11 +28,11 @@
                     <div class="mb-3">
                         <label class="form-label fw-bold small text-muted">Category</label>
                         <select name="category" class="form-select mb-1 rounded-1" required>
-                            <option value="Electronics">Electronics</option>
-                            <option value="Accessories">Accessories</option>
                             <option value="Clothing">Clothing</option>
-                            <option value="Home">Home</option>
-                            <option value="Books">Books</option>
+                            <option value="Sports">Sports</option>
+                            <option value="Accessories">Accessories</option>
+                            <option value="Shoes">Shoes</option>
+                            <option value="Equipment">Equipment</option>
                             <option value="Other">Other</option>
                         </select>
                     </div>
@@ -42,7 +42,8 @@
                     </div>
                     <div class="mb-3">
                         <label class="form-label fw-bold small text-muted">Image URL</label>
-                        <input type="text" name="image" class="form-control mb-1 rounded-1" placeholder="e.g. image.jpg or https://via.placeholder.com/200" required>
+                        <input type="text" name="image" class="form-control mb-1 rounded-1" placeholder="e.g. images/product.avif (relative path)" required>
+                        <div class="form-text text-muted small">Đặt file ảnh trong thư mục <code>images/</code>. Nhập đường dẫn: <code>images/ten-file.avif</code></div>
                     </div>
                     <div class="mb-3">
                         <label class="form-label fw-bold small text-muted">Initial Stock Quantity</label>

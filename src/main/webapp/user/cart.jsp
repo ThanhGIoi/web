@@ -34,7 +34,7 @@
                     %>
                     <div class="row mb-4 border-bottom pb-4 align-items-center">
                         <div class="col-md-3 text-center">
-                            <img src="<%= c.getProduct().getImage() %>" class="img-fluid" alt="<%= c.getProduct().getName() %>" style="max-height: 150px; object-fit: contain;">
+                            <img src="<%= request.getContextPath() + "/" + c.getProduct().getImage() %>" class="img-fluid" alt="<%= c.getProduct().getName() %>" style="max-height: 150px; object-fit: contain;" loading="lazy">
                         </div>
                         <div class="col-md-7">
                             <h5 class="mb-1"><a href="<%= request.getContextPath() %>/productDetails?id=<%= c.getProduct().getId() %>" class="text-dark text-decoration-none fs-4"><%= c.getProduct().getName() %></a></h5>

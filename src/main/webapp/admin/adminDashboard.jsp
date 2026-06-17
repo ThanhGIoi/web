@@ -93,7 +93,7 @@
                     %>
                     <tr>
                         <td class="text-center fw-bold"><%= p.getId() %></td>
-                        <td class="text-center"><img src="<%= p.getImage() %>" alt="img" style="height:50px; width:50px; object-fit:contain;" class="img-thumbnail"></td>
+                        <td class="text-center"><img src="<%= request.getContextPath() + "/" + p.getImage() %>" alt="img" style="height:50px; width:50px; object-fit:contain;" class="img-thumbnail"></td>
                         <td><a href="<%= request.getContextPath() %>/productDetails?id=<%= p.getId() %>" class="text-decoration-none text-info fw-bold"><%= p.getName() %></a></td>
                         <td><span class="badge bg-secondary"><%= p.getCategory() %></span></td>
                         <td class="fw-bold">$<%= String.format("%.2f", p.getPrice()) %></td>

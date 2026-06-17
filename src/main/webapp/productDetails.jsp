@@ -26,8 +26,8 @@
         
         <div class="row mt-4">
             <div class="col-md-5 text-center">
-                <% String imgSrc = (p.getImage() != null && !p.getImage().isEmpty()) ? p.getImage() : "https://via.placeholder.com/400"; %>
-                <img src="<%= imgSrc %>" class="img-fluid border p-3 bg-white" alt="<%= p.getName() %>" style="max-height: 400px;">
+                <% String imgSrc = (p.getImage() != null && !p.getImage().isEmpty()) ? request.getContextPath() + "/" + p.getImage() : "https://via.placeholder.com/400"; %>
+                <img src="<%= imgSrc %>" class="img-fluid border p-3 bg-white" alt="<%= p.getName() %>" style="max-height: 400px; object-fit: contain;" loading="lazy">
             </div>
             <div class="col-md-7 px-4">
                 <h2 class="fw-bold"><%= p.getName() %></h2>

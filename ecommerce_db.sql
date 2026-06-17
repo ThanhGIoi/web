@@ -15,7 +15,8 @@ CREATE TABLE products (
     description TEXT,
     category VARCHAR(100),
     price DOUBLE NOT NULL,
-    image VARCHAR(255)
+    image VARCHAR(255),
+    stock INT DEFAULT 10
 );
 
 CREATE TABLE cart (
@@ -50,9 +51,9 @@ CREATE TABLE order_items (
 INSERT INTO users (name, email, password, role) VALUES ('Admin', 'admin@shop.com', 'admin123', 'admin');
 INSERT INTO users (name, email, password, role) VALUES ('Test User', 'user@shop.com', 'user123', 'user');
 
--- Insert sample products
-INSERT INTO products (name, description, category, price, image) VALUES 
-('Laptops X1', 'High performance laptop 16GB RAM', 'Electronics', 999.99, 'laptop.jpg'),
-('Wireless Mouse', 'Ergonomic wireless mouse', 'Accessories', 29.99, 'mouse.jpg'),
-('Mechanical Keyboard', 'RGB Mechanical Keyboard Blue Switches', 'Accessories', 79.99, 'keyboard.jpg'),
-('Smartphone Pro', 'Latest smartphone with 5G', 'Electronics', 699.99, 'phone.jpg');
+-- Insert sample products (Sports & Activewear)
+INSERT INTO products (name, description, category, price, image, stock) VALUES 
+('Áo Thun Cổ Tròn Jacquard Exdry Performance World Cup', 'Áo thun thể thao cổ tròn chất liệu Jacquard Exdry cao cấp, thấm hút mồ hôi nhanh khô, phù hợp với hoạt động thể thao và chơi pickleball. Thiết kế World Cup năng động, thoải mái.', 'Clothing', 12.99, 'images/ao-thun-co-v-jacquard-exdry-performance-world-cup-thumb-12.avif', 50),
+('Áo T-Shirt Pickleball Nam Zero Mark Xanh Lá', 'Áo t-shirt pickleball nam cổ tròn Zero Mark, chất liệu vải thể thao cao cấp co giãn 4 chiều. Màu xanh lá nổi bật, giúp bạn tự tin trên sân đấu.', 'Clothing', 8.99, 'images/ao-tshirt-pickleball-nam-co-v-zero-mark-xanh-la-nhat_10.avif', 30),
+('Áo T-Shirt Pickleball Nữ Zero Mark Navy', 'Áo t-shirt pickleball nữ cổ tròn Zero Mark, thiết kế dành riêng cho nữ với form dáng ôm nhẹ nhàng. Màu Navy thanh lịch, chất vải mềm mại co giãn.', 'Clothing', 8.99, 'images/ao-tshirt-pickleball-nu-co-v-zero-mark-navy_8.avif', 30),
+('Quần Short Nam PKB Ess Exdry 1/2 Đen', 'Quần short nam thể thao PKB Ess Exdry 1/2, chất liệu Exdry thấm hút mồ hôi nhanh khô. Thiết kế thể thao năng động, màu đen cơ bản dễ phối đồ.', 'Clothing', 10.99, 'images/quan-short-nam-pkb-ess-exdry-1-2-den_83.avif', 40);

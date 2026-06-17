@@ -68,8 +68,8 @@
             %>
             <div class="col">
                 <div class="card h-100 p-2">
-                    <% String imgSrc = (p.getImage() != null && !p.getImage().isEmpty()) ? p.getImage() : "https://via.placeholder.com/200"; %>
-                    <img src="<%= imgSrc %>" class="card-img-top product-img" alt="<%= p.getName() %>">
+                    <% String imgSrc = (p.getImage() != null && !p.getImage().isEmpty()) ? request.getContextPath() + "/" + p.getImage() : "https://via.placeholder.com/200"; %>
+                    <img src="<%= imgSrc %>" class="card-img-top product-img" alt="<%= p.getName() %>" loading="lazy">
                     <div class="card-body d-flex flex-column pt-1">
                         <h5 class="card-title text-truncate mb-1" title="<%= p.getName() %>"><%= p.getName() %></h5>
                         <p class="card-text text-muted small mb-1"><%= p.getCategory() %></p>

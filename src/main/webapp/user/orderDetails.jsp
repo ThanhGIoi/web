@@ -1,5 +1,6 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 <%@ page import="java.util.List" %>
+<%@ page import="com.ecommerce.model.User" %>
 <%@ page import="com.ecommerce.model.Order" %>
 <%@ page import="com.ecommerce.model.OrderItem" %>
 <%@ page import="com.ecommerce.model.Address" %>
@@ -63,7 +64,7 @@
                                 if (item.getProduct() != null) { %>
                                     <div class="row mb-3 pb-3 border-bottom align-items-center">
                                         <div class="col-md-2 text-center">
-                                            <img src="<%= item.getProduct().getImage() %>" class="img-fluid" alt="<%= item.getProduct().getName() %>" style="max-height: 80px; object-fit: contain;">
+                                            <img src="<%= request.getContextPath() + "/" + item.getProduct().getImage() %>" class="img-fluid" alt="<%= item.getProduct().getName() %>" style="max-height: 80px; object-fit: contain;" loading="lazy">
                                         </div>
                                         <div class="col-md-6">
                                             <a href="<%= request.getContextPath() %>/productDetails?id=<%= item.getProduct().getId() %>" class="text-dark text-decoration-none fw-bold"><%= item.getProduct().getName() %></a>
