@@ -28,11 +28,11 @@
                     <div class="mb-3">
                         <label class="form-label fw-bold small text-muted">Category</label>
                         <select name="category" class="form-select mb-1 rounded-1" required>
-                            <option value="Electronics">Electronics</option>
-                            <option value="Accessories">Accessories</option>
                             <option value="Clothing">Clothing</option>
-                            <option value="Home">Home</option>
-                            <option value="Books">Books</option>
+                            <option value="Sports">Sports</option>
+                            <option value="Accessories">Accessories</option>
+                            <option value="Shoes">Shoes</option>
+                            <option value="Equipment">Equipment</option>
                             <option value="Other">Other</option>
                         </select>
                     </div>

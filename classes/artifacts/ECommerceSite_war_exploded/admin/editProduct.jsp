@@ -37,11 +37,11 @@
                     <div class="mb-3">
                         <label class="form-label fw-bold small text-muted">Category</label>
                         <select name="category" class="form-select mb-1 rounded-1" required>
-                            <option value="Electronics" <%= "Electronics".equals(p.getCategory()) ? "selected" : "" %>>Electronics</option>
-                            <option value="Accessories" <%= "Accessories".equals(p.getCategory()) ? "selected" : "" %>>Accessories</option>
                             <option value="Clothing" <%= "Clothing".equals(p.getCategory()) ? "selected" : "" %>>Clothing</option>
-                            <option value="Home" <%= "Home".equals(p.getCategory()) ? "selected" : "" %>>Home</option>
-                            <option value="Books" <%= "Books".equals(p.getCategory()) ? "selected" : "" %>>Books</option>
+                            <option value="Sports" <%= "Sports".equals(p.getCategory()) ? "selected" : "" %>>Sports</option>
+                            <option value="Accessories" <%= "Accessories".equals(p.getCategory()) ? "selected" : "" %>>Accessories</option>
+                            <option value="Shoes" <%= "Shoes".equals(p.getCategory()) ? "selected" : "" %>>Shoes</option>
+                            <option value="Equipment" <%= "Equipment".equals(p.getCategory()) ? "selected" : "" %>>Equipment</option>
                             <option value="Other" <%= "Other".equals(p.getCategory()) ? "selected" : "" %>>Other</option>
                         </select>
                     </div>
